@@ -30,6 +30,41 @@ It's fine for a machine to write the first draft. But before anything goes to pr
 
 ---
 
+## Head-to-head: vs op7418/Humanizer-zh
+
+Our deepest respect goes to [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) (6.6k+ stars) — it's the foundational project in the Chinese-humanizer space. Better-Humanizer-zh-TW stands on its shoulders, then makes structural upgrades specifically for **Traditional Chinese (Taiwan) publishing**.
+
+### 8-dimension scorecard
+
+![8-dimension scorecard: op7418 53/80 vs Better-Humanizer-zh-TW 64/80](assets/scorecard.jpg)
+
+We win 6 of 8 dimensions, tie 0, and lose 2. The two we lose are *Community Maturity* (they have 6.6k stars, we just launched) and *Installation Ease* (npx one-liner vs git clone). The other six all open a gap thanks to our **Traditional Chinese + publishing** focus.
+
+### Pattern coverage
+
+![Pattern coverage: op7418 has 4 categories / 24 patterns; Better-Humanizer-zh-TW has 8 categories / 30 patterns](assets/pattern-coverage.jpg)
+
+Categories E (Translation Accent), F (Officialese / classical-vernacular mix), and G (Taiwan Localization) are entirely missing from op7418 — its parent material is the English-language Wikipedia AI Cleanup, so when it's flattened into Chinese, these "problems that don't exist in English" get dropped. The biggest hitter is G — it scrubs out Mainland corporate jargon (*empower / fulcrum / closed loop / forge / post-mortem / break out*) that leaks into Taiwanese drafts.
+
+### Genre / register fit
+
+![Genre fit matrix: tentenco hits all seven publishing registers; op7418 fits blogs and marketing copy better](assets/genre-matrix.jpg)
+
+op7418 actually does a better job on blogs, social posts, and marketing copy — it's a generalist humanizer aimed at "warm and relatable." Better-Humanizer-zh-TW is press-oriented, with sensory cues, chapter structure, citation formats, and academic passive voice baked into its register presets — which makes it overkill for short social-media writing.
+
+### Which one should you pick?
+
+![Four-quadrant decision guide: personal authors use op7418; publishers use tentenco; skill devs install both; cross-region publishing should run separate passes](assets/decision-guide.jpg)
+
+**The short version:**
+
+- Blogging, social media, marketing copy → **op7418** (mature ecosystem, faster install)
+- Publishing, academic, white papers → **tentenco** (register presets, Taiwan localization, terminology lock)
+- Skill researchers and developers → **install both**; their trigger descriptions differ, they don't conflict
+- Cross-region simultaneous publishing (TW / HK / SG-MY / CN) → **separate passes per region**, don't use one tool to flatten everything
+
+---
+
 ## Five sources, one conclusion
 
 We merged the strengths of five projects, then layered Taiwan-specific publishing experience on top:
